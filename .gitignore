@@ -12,3 +12,4 @@ node_modules/
 /android/app/src/main/java/uniffi/
 /android/local.properties
 *.apk
+config.bat
