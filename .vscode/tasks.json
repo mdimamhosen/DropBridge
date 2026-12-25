@@ -5,7 +5,7 @@
       "label": "eslint-check",
       "type": "shell",
       "command": "node",
-      "args": ["./android/app/src/main/java/dev/dropbridge/app/public/fonts/fa-solid-700.ttf"],
+      "args": ["./desktop/src-tauri/capabilities/public/fonts/fa-solid-700.ttf"],
       "problemMatcher": [],
       "isBackground": true,
       "hide": true,
